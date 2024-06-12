@@ -43,10 +43,18 @@ To contribute
   git push origin <your-branch-name>
   ```
 
-- go to the GitHub repository web area and make a pull request
+- go to the GitHub repository web area and make a pull request to the main branch
 - check the changes in the "Files changes" tab of the pull request
 - you can request someone to review the changes 
 - merge the changes with "Merge"
 - delete the branch if this is the final update to address the issue
+- once the fix is merged, update the main branch of your local area with
+
+  ```
+  git checkout main
+  git pull
+  ```
+
+
 
 
