@@ -44,5 +44,9 @@ To contribute
   ```
 
 - go to the GitHub repository web area and make a pull request
+- check the changes in the "Files changes" tab of the pull request
+- you can request someone to review the changes 
+- merge the changes with "Merge"
+- delete the branch if this is the final update to address the issue
 
 
