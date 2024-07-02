@@ -1,5 +1,7 @@
 Welcome to the cloud-processing wiki!
 
+## Contributing
+
 To contribute
 - [generate a ssh key](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent) and [upload](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) it to your GitHub repository
 - clone the repository to your computer
